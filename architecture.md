@@ -1,3 +1,4 @@
+```mermaid
 flowchart TB
   %% OCI Security Lab - Architecture (sec-lab)
 
@@ -44,3 +45,4 @@ flowchart TB
   end
 
   INTERNET[(Internet)] --> IGW
+```
