@@ -1,0 +1,10 @@
+Jan 10 17:10:01 sec-lab-instance sshd[1234]: Accepted publickey for opc from 203.0.113.10 port 51422 ssh2: RSA SHA256:xxxx
+Jan 10 17:10:05 sec-lab-instance sshd[1239]: Invalid user admin from 198.51.100.23 port 55312
+Jan 10 17:10:06 sec-lab-instance sshd[1239]: Failed publickey for invalid user admin from 198.51.100.23 port 55312 ssh2
+Jan 10 17:10:07 sec-lab-instance sshd[1240]: Failed publickey for invalid user admin from 198.51.100.23 port 55312 ssh2
+Jan 10 17:10:10 sec-lab-instance sshd[1245]: Invalid user test from 198.51.100.23 port 55350
+Jan 10 17:10:11 sec-lab-instance sshd[1245]: Failed publickey for invalid user test from 198.51.100.23 port 55350 ssh2
+Jan 10 17:12:00 sec-lab-instance sudo: opc : TTY=pts/0 ; PWD=/home/opc ; USER=root ; COMMAND=/usr/bin/ls /root
+Jan 10 17:12:10 sec-lab-instance useradd[1301]: new user: name=siemtestuser, UID=1002, GID=1002, home=/home/siemtestuser, shell=/bin/bash
+Jan 10 17:12:12 sec-lab-instance userdel[1309]: delete user 'siemtestuser'
+Jan 10 17:13:30 sec-lab-instance sshd[1401]: Connection closed by authenticating user opc 203.0.113.10 port 51422 [preauth]
